@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="308" viewBox="0 0 1000 308">
+<defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#1b1c21" stroke-width="1"/></pattern><linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16191e"/><stop offset="1" stop-color="#25201a"/></linearGradient></defs>
+<rect width="1000" height="308" rx="20" fill="#0c0e11"/>
+<rect x="7" y="7" width="986" height="294" rx="15" fill="url(#background)" stroke="#51402b" stroke-width="2"/>
+<rect x="15" y="44" width="970" height="249" rx="8" fill="url(#grid)" />
+<path d="M7 44H993" stroke="#51402b" stroke-width="1"/>
+<circle cx="27" cy="25" r="5" fill="#a66c35"/><circle cx="45" cy="25" r="5" fill="#ecaa4a"/><circle cx="63" cy="25" r="5" fill="#4a8a74"/>
+<text x="88" y="30" fill="#d2c4af" font-family="Consolas,monospace" font-size="17">kepi@linux: ~/workspace</text>
+<text x="964" y="30" text-anchor="end" fill="#e1ae60" font-family="Consolas,monospace" font-size="13">KEPZONE / 001</text>
+<text x="42" y="80" fill="#e7ad55" font-family="Consolas,monospace" font-weight="bold" font-size="15" letter-spacing="3">SYSTEM ONLINE • PERSONAL PORTFOLIO</text>
+<text x="37" y="168" fill="#f3ede1" font-family="Consolas,monospace" font-weight="bold" font-size="94" letter-spacing="3">K E P I</text>
+<path d="M42 180H575" stroke="#d99d45" stroke-width="3"/><path d="M42 187H252" stroke="#6b4c29" stroke-width="2"/>
+<text x="42" y="219" fill="#f5bf69" font-family="Consolas,monospace" font-size="19" font-weight="bold">DEVELOPMENT  /  AI ORCHESTRATION</text>
+<text x="42" y="248" fill="#aeb4b8" font-family="Consolas,monospace" font-size="15">Linux is not just an OS. It's a way to build.</text>
+<rect x="42" y="269" width="119" height="16" rx="3" fill="#29251d" stroke="#72542f"/><text x="50" y="281" fill="#f0b658" font-family="Consolas,monospace" font-size="11">●  BUILD / TEST</text>
+<text x="178" y="281" fill="#76818b" font-family="Consolas,monospace" font-size="11">NEXT: OWN LINUX DISTRO</text>
+<path d="M653 55V293" stroke="#51402b" stroke-width="1" stroke-dasharray="3 7"/>
+<g transform="translate(672 45) scale(.48)">
+
+<circle cx="256" cy="256" r="220" fill="#16181d" stroke="#50391d" stroke-width="2"/>
+<circle cx="256" cy="256" r="174" fill="#201b17" stroke="#e4a449" stroke-width="4" stroke-dasharray="265 42 100 48"/>
+<path d="M66 257H104M408 257H446M256 66V104M256 408V446" stroke="#7f592e" stroke-width="2" fill="none"/>
+<!-- halo sparkles -->
+<path d="M103 144l5 13 13 5-13 5-5 13-5-13-13-5 13-5zM406 116l5 12 12 5-12 5-5 12-5-12-12-5 12-5z" fill="#d89a40"/>
+<path d="M83 349l4 9 10 4-10 4-4 9-4-9-10-4 10-4z" fill="#6c4a26"/>
+<!-- soft outline, hoodie silhouette -->
+<path d="M131 392Q116 351 139 320Q98 268 116 197Q119 143 163 105Q205 65 256 73Q309 65 350 105Q394 143 396 197Q414 268 373 320Q396 351 381 392Q337 424 256 435Q175 424 131 392Z" fill="#08090c" stroke="#f0aa4b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M137 326Q119 355 144 399Q188 424 256 429Q324 424 368 399Q393 355 375 326L334 301H178Z" fill="#282b33"/>
+<path d="M144 399Q170 370 184 350L256 389L328 350Q342 370 368 399Q322 426 256 429Q190 426 144 399Z" fill="#1b1d24"/>
+<path d="M144 395Q176 376 183 355M368 395Q336 376 329 355" stroke="#5d6876" stroke-width="4" fill="none" stroke-linecap="round"/>
+<!-- head shell and white face -->
+<path d="M134 242Q133 158 182 124Q218 100 256 105Q294 100 330 124Q379 158 378 242Q381 302 341 330Q306 357 256 358Q206 357 171 330Q131 302 134 242Z" fill="#21252c"/>
+<path d="M137 204Q142 143 184 119Q217 98 250 104Q189 122 171 177" fill="#363c45"/>
+<path d="M146 246Q149 198 174 172Q197 145 226 158Q245 166 256 190Q267 166 286 158Q315 145 338 172Q363 198 366 246Q365 293 334 319Q302 344 256 344Q210 344 178 319Q147 293 146 246Z" fill="#e7e4dc" stroke="#0a0c11" stroke-width="5"/>
+<path d="M155 279Q170 313 201 326Q228 339 256 339Q284 339 311 326Q342 313 357 279Q348 325 304 340Q280 350 256 351Q232 350 208 340Q164 325 155 279Z" fill="#b9b8ba"/>
+<!-- eyebrows and large anime eyes -->
+<path d="M177 204Q200 189 222 202M290 202Q312 189 335 204" fill="none" stroke="#2b2727" stroke-width="7" stroke-linecap="round"/>
+<path d="M174 227Q184 211 203 211Q224 211 234 230Q239 256 228 269Q216 283 198 279Q181 277 176 261Q171 244 174 227Z" fill="#14151a"/>
+<path d="M278 230Q288 211 309 211Q328 211 338 227Q341 244 336 261Q331 277 314 279Q296 283 284 269Q273 256 278 230Z" fill="#14151a"/>
+<ellipse cx="204" cy="248" rx="22" ry="27" fill="#a96c25"/>
+<ellipse cx="308" cy="248" rx="22" ry="27" fill="#a96c25"/>
+<path d="M185 252Q204 267 223 252Q220 272 204 273Q188 272 185 252ZM289 252Q308 267 327 252Q324 272 308 273Q292 272 289 252Z" fill="#ffd46a"/>
+<ellipse cx="204" cy="246" rx="12" ry="20" fill="#20171b"/>
+<ellipse cx="308" cy="246" rx="12" ry="20" fill="#20171b"/>
+<ellipse cx="196" cy="233" rx="9" ry="11" fill="#fffdf3"/>
+<ellipse cx="300" cy="233" rx="9" ry="11" fill="#fffdf3"/>
+<circle cx="215" cy="258" r="4" fill="#fff4da"/><circle cx="319" cy="258" r="4" fill="#fff4da"/>
+<path d="M168 225Q180 208 203 208Q223 208 234 227M278 227Q289 208 309 208Q332 208 344 225" fill="none" stroke="#0b0c10" stroke-width="8" stroke-linecap="round"/>
+<!-- blush and beak -->
+<ellipse cx="174" cy="287" rx="15" ry="6" fill="#d49b87"/><ellipse cx="338" cy="287" rx="15" ry="6" fill="#d49b87"/>
+<path d="M231 283Q256 273 281 283Q278 303 256 310Q234 303 231 283Z" fill="#c47823" stroke="#2c2020" stroke-width="4" stroke-linejoin="round"/>
+<path d="M230 283Q254 270 282 283Q269 292 256 293Q243 292 230 283Z" fill="#ffca59"/>
+<path d="M246 281L259 279" stroke="#ffedaf" stroke-width="3" stroke-linecap="round"/>
+<!-- scarf -->
+<path d="M168 332Q205 353 256 355Q306 353 344 332L350 356Q310 381 256 381Q202 381 162 356Z" fill="#ad6428" stroke="#111116" stroke-width="4"/>
+<path d="M164 338Q206 359 256 361Q306 359 348 338L346 349Q306 371 256 372Q206 371 166 349Z" fill="#fac35d"/>
+<path d="M278 371Q298 363 316 368L310 413L289 424L269 410Z" fill="#d89435" stroke="#181419" stroke-width="4"/>
+<path d="M285 378L282 408M299 375L295 408" stroke="#ffca65" stroke-width="3" stroke-linecap="round"/>
+<!-- hoodie neck zipper, little terminal pin -->
+<path d="M252 385V428" stroke="#a4a8ae" stroke-width="3" stroke-linecap="round"/>
+<rect x="174" y="376" width="43" height="27" rx="6" fill="#0c0e13" stroke="#82603a" stroke-width="2"/>
+<path d="M184 384l7 6-7 6M196 396h9" fill="none" stroke="#f1b85a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="695" y="272" width="220" height="17" rx="3" fill="#0e1114" stroke="#645039"/><text x="805" y="284" text-anchor="middle" fill="#e6b970" font-family="Consolas,monospace" font-size="11">LINUX ENTHUSIAST • KEPZONE</text>
+</svg>
