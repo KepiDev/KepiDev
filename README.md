@@ -19,7 +19,7 @@ Developer & AI Orchestrator. Linux enthusiast building practical tools and explo
 ## Projects
 
 <p align="center">
-<a href="https://github.com/auracs2ads-spec/nothingsmp-distribution">
+<a href="https://github.com/KepiDev/nothingsmp-distribution">
 <picture>
   <source media="(max-width: 550px)" srcset="assets/nothing-card-mobile.svg">
   <img alt="NothingSMP - closed beta in prep" src="assets/nothing-card.svg" width="840">
@@ -28,7 +28,7 @@ Developer & AI Orchestrator. Linux enthusiast building practical tools and explo
 </p>
 
 <p align="center">
-<a href="#shindo-control-lite">
+<a href="https://github.com/KepiDev/shindo-control-lite">
 <picture>
   <source media="(max-width: 550px)" srcset="assets/shindo-card-mobile.svg">
   <img alt="Shindo Control Lite - working local prototype" src="assets/shindo-card.svg" width="840">
@@ -39,7 +39,7 @@ Developer & AI Orchestrator. Linux enthusiast building practical tools and explo
 ## NothingSMP
 
 <p align="center">
-<a href="https://github.com/auracs2ads-spec/nothingsmp-distribution">
+<a href="https://github.com/KepiDev/nothingsmp-distribution">
 <picture>
   <source media="(max-width: 550px)" srcset="assets/nothing-feature-mobile.svg">
   <img alt="NothingSMP: technology versus magic, NeoForge, The Descent" src="assets/nothing-feature.svg" width="840">
@@ -48,6 +48,8 @@ Developer & AI Orchestrator. Linux enthusiast building practical tools and explo
 </p>
 
 ## Shindo Control Lite
+
+[Explore the public MIT source and quick start](https://github.com/KepiDev/shindo-control-lite).
 
 <p align="center">
 <picture>
@@ -102,6 +104,6 @@ Developer & AI Orchestrator. Linux enthusiast building practical tools and explo
 </a>
 </p>
 
-[Telegram / KepiDev](https://t.me/KepiDev) · [NothingSMP distribution](https://github.com/auracs2ads-spec/nothingsmp-distribution)
+[Telegram / KepiDev](https://t.me/KepiDev) · [NothingSMP distribution](https://github.com/KepiDev/nothingsmp-distribution)
 
 Concept and assets: original KEPI / After Hours visual system. Current project status is presented as work in progress, not a released product.
