@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="250" viewBox="0 0 840 250" role="img" aria-labelledby="title description">
-<title id="title">Public GitHub activity grid</title><desc id="description">CONTRIBUTION CALENDAR. 2025-12-21 — 2026-12-22. Verified 2026-12-22. Total 18. Calendar contributions • public-only.</desc>
+<title id="title">Public GitHub activity grid</title><desc id="description">CONTRIBUTION CALENDAR. 2025-12-21 — 2026-12-22. Verified 2026-12-22. Total 25. Calendar contributions • public-only.</desc>
 <rect x="0" y="0" width="840" height="250" rx="0" fill="#0D0D0D" stroke="none"/><rect x="1" y="1" width="838" height="248" rx="14" fill="#0D0D0D" stroke="#171717"/>
 <rect x="36" y="25" width="5" height="21" rx="1" fill="#FFB000" stroke="none"/>
 <text x="51" y="42" fill="#FFB000" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="19" font-weight="700" text-anchor="start">ACTIVITY / GRID</text>
@@ -382,7 +382,7 @@
 <text x="36" y="139" fill="#A6A29B" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="400" text-anchor="start">W</text>
 <text x="36" y="167" fill="#A6A29B" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9" font-weight="400" text-anchor="start">F</text>
 <text x="36" y="200" fill="#A6A29B" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" font-weight="400" text-anchor="start">2025-12-21 — 2026-12-22</text>
-<text x="804" y="200" fill="#FFB000" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">TOTAL: 18</text>
+<text x="804" y="200" fill="#FFB000" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="700" text-anchor="end">TOTAL: 25</text>
 <text x="36" y="220" fill="#A6A29B" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="400" text-anchor="start">Calendar contributions • public-only</text>
 <text x="36" y="235" fill="#A6A29B" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" font-weight="400" text-anchor="start">Last verified: 2026-12-22</text>
 </svg>
