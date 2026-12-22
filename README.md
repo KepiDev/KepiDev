@@ -1,35 +1,27 @@
-<h1 align="center">K E P I</h1>
+<div align="center">
+  <img src="kepi-header.svg" width="100%" alt="Kepi | Developer, AI orchestration and Linux enthusiast. Building toward my own Linux distro." />
+</div>
 
-<p align="center"><b>Developer · AI orchestration · Linux enthusiast</b></p>
-<p align="center">Building products with agents, testing what matters, and learning how systems work.</p>
+## &gt;_ Current quests
 
----
+<a href="https://github.com/auracs2ads-spec/nothingsmp-distribution"><img src="nothingsmp-card.svg" width="100%" alt="NothingSMP: technology vs magic, modded Minecraft; closed beta in preparation. Open project." /></a>
+
+<img src="shindo-card.svg" width="100%" alt="Shindo Control Lite: local dashboard for agent-assisted development, working prototype." />
+
+## &gt;_ System configuration
 
 ```text
-kepi@linux:~$ whoami
-Developer | Builder | Linux enthusiast
+user         Kepi
+passion      Linux / desktop customization
+workflows    Agent orchestration · automation · release engineering
+exploring    Java modding · Python utilities · Linux systems
+main goal    Build my own Linux distribution
 ```
 
-## Current projects
+I like building practical tools, defining clear requirements, keeping changes documented, and verifying results before releases. I prefer lightweight, local-first systems.
 
-| Project | Focus | Status |
-| :--- | :--- | :--- |
-| [**NothingSMP**](https://github.com/auracs2ads-spec/nothingsmp-distribution) | A modded Minecraft world: technology vs. magic, custom encounters and a dedicated launcher | Closed beta in preparation |
-| **Shindo Control Lite** | Local operator dashboard for agent-assisted development, release checks and blockers | Working local prototype |
-
-## How I work
-
-- Define the goal and acceptance criteria before implementation.
-- Coordinate coding agents, review changes and keep decisions documented.
-- Prefer reproducible builds, small commits, test evidence and clear release gates.
-- Keep tooling lightweight, local-first and practical.
-
-## Exploring
-
-Linux systems, automation, developer tools, Java modding and Python utilities.
-
-**Long-term goal:** build my own Linux distribution.
+[Explore NothingSMP →](https://github.com/auracs2ads-spec/nothingsmp-distribution)
 
 ---
 
-<p align="center"><i>Learn the system. Build the tool. Verify the result.</i></p>
+<p align="center"><sub>KEPZONE · Learn the system. Build the tool. Verify the result.</sub></p>
