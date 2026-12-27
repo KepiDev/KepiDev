@@ -107,3 +107,6 @@ Developer & AI Orchestrator. Linux enthusiast building practical tools and explo
 [Telegram / KepiDev](https://t.me/KepiDev) · [NothingSMP distribution](https://github.com/KepiDev/nothingsmp-distribution)
 
 Concept and assets: original KEPI / After Hours visual system. Current project status is presented as work in progress, not a released product.
+
+
+<!-- Yarek was here. Security audit +1. -->
